@@ -1,0 +1,72 @@
+﻿# Dependencies and generated output
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# Windows and user-profile system folders
+AppData/
+Application Data/
+Ambiente de Impressão/
+Ambiente de Rede/
+Configurações Locais/
+Cookies/
+Dados de Aplicativos/
+Menu Iniciar/
+Meus Documentos/
+Modelos/
+Recent/
+SendTo/
+Contacts/
+Favorites/
+Links/
+Music/
+OneDrive/
+Saved Games/
+Searches/
+Videos/
+Documents/
+Downloads/
+
+# Windows profile registry files
+NTUSER.DAT*
+ntuser.*
+
+# Local editor/tool state and secrets
+.codex/
+.vscode/
+.vscode-shared/
+.anaconda/
+.arduinoIDE/
+.conda/
+.continuum/
+.idlerc/
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.matplotlib/
+.ssh/
+.gitconfig
+.bash_history
+.condarc
+.lesshst
+.node_repl_history
+
+# Safety backups
+.git_backup_before_normalize_*/
+
+# Existing nested repositories / old GitHub-connected projects
+/web_project_around_pt/
+/web_project_around_react/
+/web_project_coffeeshop/
+/web_project_expenses_pt/
+/web_project_homeland/
+/web_project_library/
+
+# Local scratch / profile-level files
+/descartar/
+/anaconda_projects/
+/Untitled.ipynb
+/package.json
+/package-lock.json

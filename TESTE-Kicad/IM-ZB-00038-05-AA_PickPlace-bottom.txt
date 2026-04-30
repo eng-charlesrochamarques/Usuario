@@ -1,0 +1,12 @@
+### Footprint positions - created on 2025-05-27T12:06:09+0200 ###
+### Printed by KiCad version 9.0.2
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                         Package                   PosX       PosY       Rot  Side
+D1        KRTBLFLP71.32               LED_RGB_PLCC-6_2828    16.5500     4.0000  -90.0000  bottom
+D2        KRTBLFLP71.32               LED_RGB_PLCC-6_2828    46.5500     4.0000  -90.0000  bottom
+D3        KRTBLFLP71.32               LED_RGB_PLCC-6_2828     3.5000     4.0000  -90.0000  bottom
+D4        KRTBLFLP71.32               LED_RGB_PLCC-6_2828    56.5000     4.0000  -90.0000  bottom
+FD3       Fiducial_1mm,_Mask_3mm      Fiducial_1-3mm         21.4000    12.5000  180.0000  bottom
+FD4       Fiducial_0.5mm,_Mask_1.5mm  Fiducial_0.5-1.5mm     57.5000     8.0000    0.0000  bottom
+## End

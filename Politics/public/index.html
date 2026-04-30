@@ -1,0 +1,74 @@
+<html lang="pt-BR">
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <div class="logo-name">política<span>real</span>.br</div>
+        <div class="logo-tagline">fatos, não discursos</div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-page="feed">Feed</button>
+        <button class="nav-item" data-page="buscar">Buscar político</button>
+        <button class="nav-item" data-page="sobre">Sobre o projeto</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        Câmara com dados reais já integrada.<br><br>
+        Senado e Transparência preparados para a próxima etapa.
+      </div>
+    </aside>
+
+    <main class="main">
+      <section id="page-feed" class="page">
+        <div class="page-header">
+          <div class="page-title">Feed inicial</div>
+          <div class="page-sub">Primeira versão com dados reais carregados do backend</div>
+        </div>
+        <div id="feedList" class="feed-list"></div>
+      </section>
+
+      <section id="page-buscar" class="page hidden">
+        <div class="page-header">
+          <div class="page-title">Buscar deputado federal</div>
+          <div class="page-sub">Consulta em tempo real na API da Câmara</div>
+        </div>
+
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="Ex: nikolas, tabata, erika, kim..." />
+        </div>
+
+        <div id="statusBox" class="status-box">Digite ao menos 2 letras para pesquisar.</div>
+        <div id="searchResults" class="buscar-results"></div>
+      </section>
+
+      <section id="page-perfil" class="page hidden">
+        <button id="backToSearch" class="back-btn">← Voltar à busca</button>
+        <div id="perfilContent"></div>
+      </section>
+
+      <section id="page-sobre" class="page hidden">
+        <div class="page-header">
+          <div class="page-title">Sobre o projeto</div>
+          <div class="page-sub">Base funcional com integração real</div>
+        </div>
+
+        <div class="sobre-card">
+          <h3>O que esta versão já faz?</h3>
+          <p>Busca deputados federais em tempo real, mostra dados básicos do perfil, lista proposições do parlamentar e resume despesas por categoria usando dados oficiais.</p>
+        </div>
+
+        <div class="sobre-card">
+          <h3>Próximos passos</h3>
+          <ul>
+            <li>Integrar Senado</li>
+            <li>Adicionar feed real de votações e proposições</li>
+            <li>Adicionar Portal da Transparência com token no backend</li>
+            <li>Adicionar resumo de proposições com IA</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+.env
+
+# Arquivos do prototipo Python anterior, se voce quiser manter a pasta limpa no Git.
+.venv/
+__pycache__/
+instance/

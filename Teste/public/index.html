@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cotador de Componentes</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">BOM pricing</p>
+          <h1>Cotador de componentes</h1>
+          <p class="subtitle">Carregue sua planilha Excel, escolha a coluna do part number e baixe o arquivo com preco, estoque e links dos fornecedores.</p>
+        </div>
+        <div class="status" id="status">Pronto</div>
+      </section>
+
+      <section class="workspace">
+        <div class="upload-panel">
+          <form id="uploadForm">
+            <label for="file">Arquivo Excel (.xlsx ou .xlsm)</label>
+            <div class="upload-box">
+              <input id="file" name="file" type="file" accept=".xlsx,.xlsm" required>
+              <button type="submit">Carregar preview</button>
+            </div>
+          </form>
+
+          <form id="enrichForm" class="options" hidden>
+            <input id="fileId" name="fileId" type="hidden">
+            <input id="filename" name="filename" type="hidden">
+
+            <label for="partColumn">Coluna do componente</label>
+            <select id="partColumn" name="partColumn"></select>
+
+            <fieldset>
+              <legend>Fornecedores</legend>
+              <label><input type="checkbox" name="suppliers" value="mouser" checked> Mouser</label>
+              <label class="optional-supplier"><input type="checkbox" name="suppliers" value="octopart" checked> Octopart / Nexar</label>
+              <label class="optional-supplier"><input type="checkbox" name="suppliers" value="digikey" checked> Digi-Key Alemanha</label>
+              <label class="optional-supplier"><input type="checkbox" name="suppliers" value="tme" checked> TME</label>
+            </fieldset>
+
+            <button type="submit">Preencher e baixar</button>
+          </form>
+        </div>
+
+        <div class="preview-panel">
+          <div class="preview-head">
+            <div>
+              <p class="eyebrow">Preview</p>
+              <h2 id="previewTitle">Nenhum arquivo carregado</h2>
+            </div>
+          </div>
+          <div id="previewEmpty" class="empty">A primeira aba da planilha aparece aqui antes da cotacao.</div>
+          <div class="table-wrap" id="tableWrap" hidden>
+            <table id="previewTable"></table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "cotador-componentes-js",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "fast-xml-parser": "^5.7.2",
+    "multer": "^2.0.2",
+    "read-excel-file": "^5.8.8",
+    "write-excel-file": "^1.4.30"
+  }
+}
